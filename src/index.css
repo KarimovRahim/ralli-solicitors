@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-primary-900: #0A0A0B; /* Deep near black */
+  --color-primary-800: #18181B; /* Zinc 900 */
+  --color-accent-500: #2563EB; /* Premium Blue */
+  --color-surface-50: #FAFAFA;
+  --color-surface-100: #F4F4F5;
+  --color-surface-200: #E4E4E7;
+  --color-gold-500: #D4AF37; /* Very subtle for legal trust */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-surface-50 text-primary-900 antialiased selection:bg-accent-500 selection:text-white;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+}
